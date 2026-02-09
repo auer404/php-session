@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Créer un compte</title>
+</head>
+<body>
+    
+    <form action="process_account_creation.php" method="post" enctype="multipart/form-data">
+        <!-- IMPORTANT : enctype="multipart/form-data" pour un bon fonctionnement du input type="file" -->
+
+        <p><input name="login" placeholder="Votre identifiant" type="text" required></p>
+        <p><input name="password" placeholder="Votre mot de passe" type="password" required></p>
+        <p><input name="password2" placeholder="Répétez votre mot de passe" type="password" required></p>
+        <p><input type="text" name="firstname" placeholder="Votre prénom" required></p>
+        <p><input type="text" name="lastname" placeholder="Votre nom" required></p>
+        <p>Image d'avatar (PNG ou JPG) : <input type="file" name="avatar" value=""></p>
+        <p><input type="submit" value="Créer mon compte"></p>
+
+    </form>
+
+</body>
+</html>
